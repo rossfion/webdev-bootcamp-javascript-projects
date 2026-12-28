@@ -22,7 +22,7 @@ This repository documents my hands-on practice as I move from core JavaScript fu
 
 • Fundamentals: Variables, conditionals, loops, functions, and scope.
 • Intermediate JS: Arrays, objects, higher-order functions, and callbacks.
-• DOM Manipulation: Querying elements, manipulating styles and classes, and handling click/keyboard event listeners. [1] (/goto?url=CAESZwHEIkXXaOoC-rwQC232LC4ctj2BisWY5IyRlzAXuvXJ-Vk_mqJ4SI1yru9kcCg4sRbhwszzU8ACRVe1ijG6OwpKsynp-nGvcMAX2XUJP7RksjuJ8tEHrIoM86Sd3aiogpwtAwQO1ww)
+• DOM Manipulation: Querying elements, manipulating styles and classes, and handling click/keyboard event listeners. 
 
 🚀 How to Run Locally
 
