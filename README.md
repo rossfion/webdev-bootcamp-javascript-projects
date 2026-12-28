@@ -10,7 +10,7 @@ This repository documents my hands-on practice as I move from core JavaScript fu
 
 • 01-Introduction — Variables, data types (strings and numbers), functions.
 • 02-Intermediate-JavaScript — Control statements, comparators & equality, arrays.
-• 03-Dom-Manipulation (To be added later) — Selecting and modifying HTML elements, handling user events, and building interactive browser projects (e.g., Dicee Game, Drum Kit). 
+• 03-Dom-Manipulation — Selecting and modifying HTML elements, handling user events, and building interactive browser projects (e.g., Dicee Game, Drum Kit). 
 
 🛠️ Technologies Used
 
